@@ -35,7 +35,7 @@ AWS 認証情報はブラウザに渡しません。localhost の Node.js サー
 
 ## クイックスタート
 
-Node.js 22.23.4 を基準に動作確認しています。CI も `.nvmrc` の同じバージョンを使用します。
+Node.js 22.24.0 を基準に動作確認しています。CI も `.nvmrc` の同じバージョンを使用します。
 
 ```bash
 git clone https://github.com/koyamasoft/s3-file-manager.git
